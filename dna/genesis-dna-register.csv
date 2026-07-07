@@ -1,0 +1,2 @@
+id,date,type,decision,evidence,impact,related_rfc,related_knowledge,future_evolution
+DNA-GEN-20260707-001,2026-07-07,Architecture,Create Genesis v2 as Type A knowledge-origin repository,Epic000,Defines v2 repository and workflow,RFC-0000-Genesis,Knowledge_Origins.md,Validate through future sprints

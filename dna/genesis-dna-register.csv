@@ -1,2 +1,4 @@
 id,date,type,decision,evidence,impact,related_rfc,related_knowledge,future_evolution
 DNA-GEN-20260707-001,2026-07-07,Architecture,Create Genesis v2 as Type A knowledge-origin repository,Epic000,Defines v2 repository and workflow,RFC-0000-Genesis,Knowledge_Origins.md,Validate through future sprints
+DNA-000001,2026-07-07,Root Architecture,Freeze OCI Knowledge Architecture as inherited root RFC,Epic000-ex,Adds manifesto root architecture and Knowledge Commit protocol,RFC-0000-OCI-Knowledge-Architecture,KA-000001,Use as inheritance model for future domains
+DNA-000002,2026-07-07,Genesis Law,Adopt Genesis Law 001: reality is discovered,Epic000-ex,Clarifies Genesis discovery posture,RFC-0000-Genesis,KA-000002,Validate through BlockStar and future products

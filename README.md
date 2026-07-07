@@ -37,3 +37,14 @@ Genesis creates new reality. It must remain independent from GAIS execution, whi
 - `lexicon/` - canonical terms.
 - `engines/` - operating engines for Genesis workflow.
 - `diagrams/` - architecture diagrams.
+
+
+## Genesis Law 001
+
+Reality is never designed. Reality is discovered.
+
+Genesis projects create conditions where real users, experiments, evidence, and products reveal reusable knowledge.
+
+## Knowledge Commit
+
+Genesis commits should be treated as Knowledge Commits when they add evidence, knowledge assets, RFC updates, DNA updates, or KCL changes.

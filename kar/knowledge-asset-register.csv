@@ -1,2 +1,4 @@
 id,date,sprint,type,asset,kcl,source,related_evidence,related_rfc,related_dna
 KAR-GEN-20260707-001,2026-07-07,Sprint 0,Decision Principle,Genesis creates knowledge by creating new reality,KCL1,Epic000,,RFC-0000-Genesis,DNA-GEN-20260707-001
+KA-000001,2026-07-07,Sprint 0,Root Architecture,OCI Knowledge Architecture frozen as root RFC,KCL1,Epic000-ex,,RFC-0000-OCI,DNA-000001
+KA-000002,2026-07-07,Sprint 0,Genesis Law,Reality is never designed; reality is discovered,KCL1,Epic000-ex,,RFC-0000-Genesis,DNA-000002
